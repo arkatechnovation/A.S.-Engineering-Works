@@ -64,7 +64,7 @@ export async function POST(request: Request) {
     return Response.json(
       {
         ok: false,
-        error: "We could not record your enquiry right now. Please call +91 98116 06544.",
+        error: "We could not record your enquiry right now. Please call +91 98719 62407.",
       },
       { status: 500 },
     );

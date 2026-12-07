@@ -9,8 +9,8 @@ export const site = {
   contact: {
     person: "Akhtar Ali Khan",
     designation: "Managing Director",
-    phone: "+91 98116 06544",
-    phoneHref: "tel:+919811606544",
+    phone: "+91 98719 62407",
+    phoneHref: "tel:+919871962407",
     email: "akhtar@asenggworks.com",
     emailHref: "mailto:akhtar@asenggworks.com",
     // Main address and map pin as published on the original contact page.
@@ -24,7 +24,7 @@ export const site = {
       lines: ["Plot No. G-195, Sector 63", "Noida 201307, Uttar Pradesh, India"],
     },
     // WhatsApp deep link derived from the published mobile number.
-    whatsapp: "https://wa.me/919811606544",
+    whatsapp: "https://wa.me/919871962407",
     mapUrl: "https://maps.google.com?q=28.59221000,77.32750000",
   },
   facts: [
